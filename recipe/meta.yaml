@@ -1,5 +1,5 @@
 {% set name = "icalendar" %}
-{% set version = "7.3.2" %}
+{% set version = "7.3.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/icalendar-{{ version }}.tar.gz
-  sha256: f15380927aed4318860e001c03b543c48578c73aec46e2d384c5d0802082b808
+  sha256: 816a74360ad679c93d2c1db00a44d30cef490f4c3d8d62e4d0e40bd5d1cd5082
 
 build:
   noarch: python
